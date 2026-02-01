@@ -1,1 +1,2 @@
 from .normalizer import EnglishTextNormalizer, BasicMultilingualTextNormalizer
+from .polish_utils import PolishTextNormalizer, polish_normalizer, load_bigos_dataset
